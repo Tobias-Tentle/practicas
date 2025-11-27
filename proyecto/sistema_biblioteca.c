@@ -21,6 +21,14 @@ typedef struct{
     int activo;
 }Usuario;
 
+typedef struct{
+    int id;
+    int id_libro;
+    int id_usuario;
+    char fecha_pretamo[20];
+    char fecha_devolucion[20];
+    int devuelto;
+}Prestamo;
 
 
 int main(){
