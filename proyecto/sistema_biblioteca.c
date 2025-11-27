@@ -10,7 +10,18 @@ typedef struct{
     int anio;
     char categoria[30];
     int disponible;
-}libro;
+}Libro;
+
+
+typedef struct{
+    int id;
+    char nombre[50];
+    char carrera[50];
+    int matricula;
+    int activo;
+}Usuario;
+
+
 
 int main(){
     
